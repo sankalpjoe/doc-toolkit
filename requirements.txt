@@ -1,0 +1,9 @@
+streamlit
+pypdf
+pdf2docx
+docx2pdf
+pandas
+openpyxl
+pdfplumber
+pymupdf
+pywin32
